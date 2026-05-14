@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lr4S</string>
+    <string name="text_hello">Поздороваться</string>
+    <string name="text_count">Посчитаем</string>
+</resources>
